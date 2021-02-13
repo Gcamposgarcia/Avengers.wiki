@@ -4,4 +4,5 @@
 
 [Pasos proyectos: Avengers](Avengers)
 
-[Apoyo Avengers](Fantastic Four)
+[Apoyo: Avengers](4F)
+[Apoyo: Avengers](X-Men)
